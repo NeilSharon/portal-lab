@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortalTab — Cross-Window Physics Handoff</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- Active Portal Edge Glow Indicators -->
+  <div id="portal-left" class="portal-edge left" aria-hidden="true"></div>
+  <div id="portal-right" class="portal-edge right" aria-hidden="true"></div>
+
+  <!-- Compact HUD -->
+  <aside class="hud" aria-label="Window Status">
+    <div class="hud-title">PORTAL_TAB<span>.JS</span></div>
+    <div class="hud-row">
+      <span>Window ID:</span>
+      <code id="window-id">—</code>
+    </div>
+    <div class="hud-row">
+      <span>Status:</span>
+      <strong id="peer-status" class="status-solo">Waiting for peer...</strong>
+    </div>
+    <div class="hud-row">
+      <span>Portal Edge:</span>
+      <code id="portal-side">None</code>
+    </div>
+    <div class="hud-actions">
+      <button type="button" id="btn-spawn" class="btn">Reset / Spawn Ball</button>
+    </div>
+    <p class="hud-hint">Click &amp; drag anywhere to flick the ball. Open this same URL in a 2nd window side-by-side.</p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
